@@ -230,11 +230,4 @@
 ---
 ## License
 
-[The MIT License](http://piecioshka.mit-license.org) @ 2017
-
-
-[demo-1]: https://piecioshka.github.io/warsawjs-workshop-7-webcomponents/1-mockup
-[demo-2]: https://piecioshka.github.io/warsawjs-workshop-7-webcomponents/2-github-profile-card
-[demo-3]: https://piecioshka.github.io/warsawjs-workshop-7-webcomponents/3-media-projector
-[demo-4-1]: https://piecioshka.github.io/warsawjs-workshop-7-webcomponents/3-component-import/html-import.html
-[demo-4-2]: https://piecioshka.github.io/warsawjs-workshop-7-webcomponents/3-component-import/fetch-api.html
+[The MIT License](http://piecioshka.mit-license.org) @ 2026
